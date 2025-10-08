@@ -1,0 +1,6 @@
+@DocumentScanner_HostAddress = http://localhost:5027
+
+GET {{DocumentScanner_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
